@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Vinay
 
-<!--
-**vinayA-a11y/vinayA-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ❄️ Snowflake Developer
 
-Here are some ideas to get you started:
+I'm a passionate Snowflake Developer with 3+ years of experience in designing, developing, and optimizing cloud-native data platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+
+- ❄️ Snowflake
+- 🐍 Python
+- 🗄 SQL
+- 📊 dbt
+- ⚡ PySpark
+- ☁️ Databricks
+- 🐙 Git & GitHub
+
+### 🌱 Currently Learning
+
+- Advanced Snowflake Performance Tuning
+- Data Engineering Best Practices
+- Apache Airflow
+
+### 📫 Connect with Me
+
+- LinkedIn: *(https://www.linkedin.com/in/vinay-anumanthapalli-a-729130112/)*
+
+---
+⭐ Thanks for visiting my profile!
